@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bright Future School (Demo) - PatilWebsmith</title>
+<link rel="stylesheet" href="../css/fonts.css"><link rel="stylesheet" href="demo.css">
+</head>
+<body class="school" data-mark="BF" data-multi="0">
+<div class="note">Demo by PatilWebsmith. Fictional business, sample pictures. <a href="../demos.html" target="_top">Back to demos</a></div>
+<header><b>Bright Future School</b><nav><a href="#gallery">Gallery</a><a href="#list">Programs</a><a href="#form">Send Enquiry</a></nav></header>
+<section class="hero"><img src="img/school2.webp" alt=""><div><h1>Admissions are open</h1><p>Courses, notices and enquiries in one place.</p><a class="cta" href="#form">Send Enquiry</a></div></section>
+<section id="gallery" class="stage flipstage"><h2>Life at School</h2><div class="flips"><button type="button" class="flip" aria-pressed="false"><span><img src="img/school2.webp" alt=""></span><span><b>Classrooms</b><small>Group learning</small></span></button><button type="button" class="flip" aria-pressed="false"><span><img src="img/school1.webp" alt=""></span><span><b>Parent Portal</b><small>Results and attendance</small></span></button><button type="button" class="flip" aria-pressed="false"><span><img src="img/school3.webp" alt=""></span><span><b>Computer Lab</b><small>Practice every week</small></span></button></div><p>Tap a card to flip it</p></section>
+<section id="tool" class="tool"><h2>Find Your Program</h2><label>Child age<input type="range" id="age" min="3" max="15" value="6"></label><p class="out" id="program">Age 6: Classes 1 to 4</p></section>
+<main id="list"><h2>Programs</h2><div class="filters"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="classes" aria-pressed="false">Classes</button><button type="button" data-filter="portal" aria-pressed="false">Portal</button></div><div class="cards"><article class="card" data-tag="classes"><button type="button" class="shot" data-zoom="img/school2.webp" aria-label="View Primary Classes"><img src="img/school2.webp" alt="Primary Classes" loading="lazy"></button><h3>Primary Classes</h3><p>Strong basics</p><button type="button" class="add" data-item="Primary Classes">Choose</button></article><article class="card" data-tag="portal"><button type="button" class="shot" data-zoom="img/school1.webp" aria-label="View Parent Portal"><img src="img/school1.webp" alt="Parent Portal" loading="lazy"></button><h3>Parent Portal</h3><p>Attendance and results</p><button type="button" class="add" data-item="Parent Portal">Choose</button></article><article class="card" data-tag="classes"><button type="button" class="shot" data-zoom="img/school3.webp" aria-label="View Computer Lab"><img src="img/school3.webp" alt="Computer Lab" loading="lazy"></button><h3>Computer Lab</h3><p>Learn by doing</p><button type="button" class="add" data-item="Computer Lab">Choose</button></article></div></main>
+<section class="tool quotes"><h2>Customer Reviews</h2><div class="slots"><figure><div>★★★★★</div><blockquote>Your customer's review appears here.</blockquote><figcaption>Customer 1</figcaption></figure><figure><div>★★★★★</div><blockquote>Your customer's review appears here.</blockquote><figcaption>Customer 2</figcaption></figure><figure><div>★★★★★</div><blockquote>Your customer's review appears here.</blockquote><figcaption>Customer 3</figcaption></figure></div></section>
+<form id="form"><h2>Send Enquiry</h2><p id="picked">Nothing selected yet.</p><label>Your name<input name="name" required></label><label>Student class<select name="cls"><option>Nursery</option><option>1 to 4</option><option>5 to 7</option><option>8 to 10</option></select></label><button type="submit" class="cta">Send Enquiry</button><p id="done" aria-live="polite"></p></form>
+<section class="fx"><h2>Effects used on this page</h2><ul><li>Counter preloader</li><li>Logo cutout reveal</li><li>Curtain reveal</li><li>Page flip reveal</li><li>Scroll animation</li><li>3D tilt cards</li><li>3D flip cards</li><li>Program finder</li></ul><button type="button" id="replay">Replay intro</button><a href="../contact.html" target="_top">I want a website like this</a></section>
+<dialog id="zoom"><img alt="Enlarged view"><button type="button">Close</button></dialog>
+<script src="demo.js"></script>
+<script src="extra.js"></script>
+</body>
+</html>

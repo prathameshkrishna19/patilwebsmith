@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CareFirst Clinic (Demo) - PatilWebsmith</title>
+<link rel="stylesheet" href="../css/fonts.css"><link rel="stylesheet" href="demo.css">
+</head>
+<body class="clinic" data-mark="CF" data-multi="0">
+<div class="note">Demo by PatilWebsmith. Fictional business, sample pictures. <a href="../demos.html" target="_top">Back to demos</a></div>
+<header><b>CareFirst Clinic</b><nav><a href="#gallery">Gallery</a><a href="#list">Services</a><a href="#form">Book Appointment</a></nav></header>
+<section class="hero"><img src="img/clinic3.webp" alt=""><div><h1>Care you can trust</h1><p>Choose a service, pick a time, done.</p><a class="cta" href="#form">Book Appointment</a></div></section>
+<section id="gallery" class="stage visit"><h2>How a Visit Works</h2><svg class="pulse" viewBox="0 0 600 80" aria-hidden="true"><path pathLength="1" d="M0 40H170L195 12L225 70L250 40H370L390 22L410 56L430 40H600"/></svg><ol class="steps"><li>Choose a service</li><li>Pick a time</li><li>Get confirmation</li><li>Meet the doctor</li></ol></section>
+<section id="tool" class="tool"><h2>Find the Right Desk</h2><p>What do you need today?</p><div class="row" data-pick="Need"><button type="button" aria-pressed="false">Fever or cough</button><button type="button" aria-pressed="false">Child care</button><button type="button" aria-pressed="false">Tooth pain</button><button type="button" aria-pressed="false">Regular checkup</button></div><p class="out" id="pickOut">Tap an option.</p></section>
+<main id="list"><h2>Services</h2><div class="filters"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="daily" aria-pressed="false">Visit</button><button type="button" data-filter="online" aria-pressed="false">Online</button></div><div class="cards"><article class="card" data-tag="daily"><button type="button" class="shot" data-zoom="img/clinic1.webp" aria-label="View General Medicine"><img src="img/clinic1.webp" alt="General Medicine" loading="lazy"></button><h3>General Medicine</h3><p>Mon to Sat, 10 am to 1 pm</p><button type="button" class="add" data-item="General Medicine">Choose</button></article><article class="card" data-tag="online"><button type="button" class="shot" data-zoom="img/clinic2.webp" aria-label="View Online Appointment"><img src="img/clinic2.webp" alt="Online Appointment" loading="lazy"></button><h3>Online Appointment</h3><p>Book from your phone</p><button type="button" class="add" data-item="Online Appointment">Choose</button></article><article class="card" data-tag="daily"><button type="button" class="shot" data-zoom="img/clinic3.webp" aria-label="View Health Checkup"><img src="img/clinic3.webp" alt="Health Checkup" loading="lazy"></button><h3>Health Checkup</h3><p>Tue, Thu, Sat, 4 pm to 7 pm</p><button type="button" class="add" data-item="Health Checkup">Choose</button></article></div></main>
+<section class="tool quotes"><h2>Customer Reviews</h2><div class="slots"><figure><div>★★★★★</div><blockquote>Your customer's review appears here.</blockquote><figcaption>Customer 1</figcaption></figure><figure><div>★★★★★</div><blockquote>Your customer's review appears here.</blockquote><figcaption>Customer 2</figcaption></figure><figure><div>★★★★★</div><blockquote>Your customer's review appears here.</blockquote><figcaption>Customer 3</figcaption></figure></div></section>
+<form id="form"><h2>Book Appointment</h2><p id="picked">Nothing selected yet.</p><label>Your name<input name="name" required></label><label>Date<input type="date" name="from" required></label><fieldset><legend>Time</legend><label><input type="radio" name="slot" value="10:00 am" required>10:00 am</label><label><input type="radio" name="slot" value="11:30 am">11:30 am</label><label><input type="radio" name="slot" value="5:00 pm">5:00 pm</label></fieldset><button type="submit" class="cta">Book Appointment</button><p id="done" aria-live="polite"></p></form>
+<section class="fx"><h2>Effects used on this page</h2><ul><li>Counter preloader</li><li>Logo cutout reveal</li><li>Curtain reveal</li><li>Split door reveal</li><li>Scroll animation</li><li>3D tilt cards</li><li>Heartbeat line animation</li><li>Step timeline</li><li>Service finder</li></ul><button type="button" id="replay">Replay intro</button><a href="../contact.html" target="_top">I want a website like this</a></section>
+<dialog id="zoom"><img alt="Enlarged view"><button type="button">Close</button></dialog>
+<script src="demo.js"></script>
+<script src="extra.js"></script>
+</body>
+</html>

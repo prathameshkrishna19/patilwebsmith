@@ -1,0 +1,70 @@
+/* Orange accent, demo showcase, comparison, planner, FAQ, WhatsApp button. */
+.btn-accent { background: #ff701c; color: #1a0b00; border: 0; }
+[hidden] { display: none !important; }
+.hero-cta, .pills { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
+.pills { margin-bottom: 1.25rem; }
+.pill { border: 1px solid rgba(255,255,255,.22); border-radius: 99px; padding: .5rem 1.1rem; font-size: .875rem; }
+.pill[aria-pressed="true"] { background: #ff701c; border-color: #ff701c; color: #1a0b00; }
+.showcase, .planner, .check { max-width: 56rem; margin: 0 auto; text-align: center; }
+.showcase p { margin: 1rem 0; color: var(--mut); }
+.frame { border-radius: 1rem; overflow: hidden; background: #fff; }
+.frame-bar { display: flex; gap: 6px; padding: 10px; background: #dfe6ea; }
+.frame-bar i { width: 10px; height: 10px; border-radius: 50%; background: #9aaab4; }
+.frame iframe { display: block; width: 100%; height: 420px; border: 0; }
+.compare { --x: 50%; position: relative; max-width: 56rem; margin: 0 auto; height: 300px; border-radius: 1.5rem; overflow: hidden; }
+.compare .old, .compare .new { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: .6rem; padding: 0 1.5rem; }
+.compare .old { background: #e9e9e9; color: #333; font-family: serif; align-items: flex-start; }
+.compare .new { background: linear-gradient(135deg, #04456a, #021d33); align-items: flex-end; text-align: right; clip-path: inset(0 0 0 var(--x)); }
+.compare .new b { font: 400 clamp(1.5rem, 4vw, 2.6rem)/1.1 var(--font-display); max-width: 14ch; }
+.compare .new em { font-style: normal; background: #ff701c; color: #1a0b00; border-radius: 99px; padding: .5rem 1.25rem; }
+.compare::after { content: ''; position: absolute; top: 0; bottom: 0; left: var(--x); width: 3px; margin-left: -1px; background: #ff701c; }
+.compare input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; z-index: 2; touch-action: pan-y; }
+.compare:focus-within { outline: 2px solid #fff; outline-offset: 3px; }
+.planner fieldset { border: 0; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.planner legend { width: 100%; margin-bottom: .6rem; color: var(--mut); font-size: .875rem; }
+.planner p { margin: 1rem 0; }
+.check h2, .faq h2 { font-size: 2.25rem; line-height: 1.1; }
+.check p { margin: .75rem 0 0; color: var(--mut); }
+.check div { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.25rem; }
+.check input { flex: 1 1 14rem; max-width: 22rem; border-radius: 99px; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.05); padding: .65rem 1.1rem; }
+.faq details { max-width: 48rem; margin: 0 auto .75rem; padding: 1rem 1.5rem; border-radius: 1rem; }
+.faq summary { cursor: pointer; font-weight: 500; }
+.faq details p { margin-top: .75rem; color: var(--mut); }
+.demo-thumb { aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; font: 400 3rem var(--font-display); }
+.demo-thumb.hotel { background: #1f5c45; } .demo-thumb.clinic { background: #0b6f8f; } .demo-thumb.shop { background: #a8430d; }
+.wa-float { position: fixed; right: 1rem; bottom: 1rem; z-index: 55; display: flex; align-items: center; gap: .5rem; background: #25d366; color: #062b14; border-radius: 99px; padding: .8rem; font-weight: 500; font-size: .875rem; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.wa-float svg { width: 1.6rem; height: 1.6rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+.wa-float span { display: none; }
+.wa-float.tuck { opacity: 0; pointer-events: none; }
+@media (min-width: 640px) { .wa-float { padding: .7rem 1.1rem; } .wa-float span { display: inline; } .compare .old, .compare .new { padding: 0 3rem; } }
+/* one more menu item: keep the compact menu until there is room */
+@media (min-width: 768px) and (max-width: 1023px) { .nav-links { display: none; } .menu-btn { display: flex; } }
+
+/* See Your Business Online */
+.biz-text { text-align: center; color: var(--mut); margin-bottom: 1rem; }
+.biz-grid { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); align-items: stretch; }
+.biz-grid .showcase { max-width: none; width: 100%; padding: 1rem; display: flex; flex-direction: column; align-items: center; gap: .9rem; }
+.devices { display: flex; gap: .5rem; }
+.biz-grid .frame { width: 100%; height: 424px; background: #0b1f2c; }
+.biz-grid .frame iframe { width: 100%; height: 400px; transform-origin: 0 0; background: #fff; }
+.biz-info { padding: 1.25rem; display: flex; flex-direction: column; gap: .6rem; }
+.biz-info h3 { font-size: 1.35rem; }
+.feats { display: grid; gap: .4rem; }
+.feats label { display: flex; align-items: center; gap: .6rem; font-size: .875rem; padding: .45rem .7rem; border: 1px solid rgba(255,255,255,.14); border-radius: .7rem; cursor: pointer; }
+.feats label:has(input:checked) { border-color: #ff701c; background: rgba(255,112,28,.14); }
+.feats input { accent-color: #ff701c; }
+.biz-info p { font-size: .875rem; color: var(--mut); }
+.included { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: 1rem; }
+.included li { font-size: .8125rem; border: 1px solid rgba(255,255,255,.18); border-radius: 99px; padding: .35rem .9rem; }
+.included li::before { content: '\2713  '; color: #ff701c; }
+@media (min-width: 900px) { .biz-grid { grid-template-columns: minmax(0, 1fr) 19rem; } }
+
+.review-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.review-list:not(:empty) { margin-bottom: 1rem; }
+.review .stars { color: #ff701c; } .review blockquote { margin: .5rem 0; } .review figcaption { color: var(--mut); font-size: .875rem; }
+.review-form { max-width: 44rem; margin: 0 auto; display: grid; gap: .7rem; grid-template-columns: 1fr 1fr auto; }
+.review-form input:not([type=checkbox]), .review-form select, .review-form textarea { width: 100%; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.2); border-radius: .7rem; padding: .6rem .8rem; }
+.review-form select option { background: #002b42; }
+.review-form textarea, .review-form label, .review-form button, .review-form p { grid-column: 1 / -1; }
+.review-form label { font-size: .8125rem; color: var(--mut); } .review-form button { justify-self: center; }
+@media (max-width: 639px) { .review-form { grid-template-columns: 1fr; } }

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Studio Nest (Demo) - PatilWebsmith</title>
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="demo.css">
+</head>
+
+<body class="interior" data-mark="SN" data-multi="1">
+    <div class="note">Demo by PatilWebsmith. Fictional business, sample pictures. <a href="../demos.html"
+            target="_top">Back to demos</a></div>
+    <header><b>Studio Nest</b>
+        <nav><a href="#gallery">Gallery</a><a href="#list">Projects</a><a href="#form">Request Consultation</a></nav>
+    </header>
+    <section class="hero"><img src="img/room2.webp" alt="">
+        <div>
+            <h1>Spaces that feel like home</h1>
+            <p>See our rooms and ask for a consultation.</p><a class="cta" href="#form">Request Consultation</a>
+        </div>
+    </section>
+    <section id="gallery" class="stage wallstage">
+        <h2>Project Wall</h2>
+        <div class="wall"><img src="img/room1.webp" alt="" loading="lazy"><img src="img/room4.webp" alt=""
+                loading="lazy"><img src="img/room2.webp" alt="" loading="lazy"><img src="img/home1.webp" alt=""
+                loading="lazy"><img src="img/room5.webp" alt="" loading="lazy"><img src="img/room3.webp" alt=""
+                loading="lazy"></div>
+    </section>
+    <section id="tool" class="tool">
+        <h2>Set the Mood</h2>
+        <div class="view" id="mood"><img src="img/room2.webp" alt="Room preview"><i></i></div>
+        <div class="row" data-pick="Mood"><button type="button" aria-pressed="false">Natural</button><button
+                type="button" aria-pressed="false">Warm</button><button type="button"
+                aria-pressed="false">Cool</button><button type="button" aria-pressed="false">Evening</button></div>
+        <p class="out" id="pickOut">Pick a mood.</p>
+    </section>
+    <main id="list">
+        <h2>Projects</h2>
+        <div class="filters"><button type="button" data-filter="all" aria-pressed="true">All</button><button
+                type="button" data-filter="home" aria-pressed="false">Home</button><button type="button"
+                data-filter="office" aria-pressed="false">Office</button></div>
+        <div class="cards">
+            <article class="card" data-tag="home"><button type="button" class="shot" data-zoom="img/room1.webp"
+                    aria-label="View Urban Loft"><img src="img/room1.webp" alt="Urban Loft" loading="lazy"></button>
+                <h3>Urban Loft</h3>
+                <p>Open and bright</p><button type="button" class="add" data-item="Urban Loft">I like this</button>
+            </article>
+            <article class="card" data-tag="home"><button type="button" class="shot" data-zoom="img/room2.webp"
+                    aria-label="View Calm Living"><img src="img/room2.webp" alt="Calm Living" loading="lazy"></button>
+                <h3>Calm Living</h3>
+                <p>Soft minimal style</p><button type="button" class="add" data-item="Calm Living">I like this</button>
+            </article>
+            <article class="card" data-tag="office"><button type="button" class="shot" data-zoom="img/room4.webp"
+                    aria-label="View Work Studio"><img src="img/room4.webp" alt="Work Studio" loading="lazy"></button>
+                <h3>Work Studio</h3>
+                <p>Office makeover</p><button type="button" class="add" data-item="Work Studio">I like this</button>
+            </article>
+            <article class="card" data-tag="office"><button type="button" class="shot" data-zoom="img/room5.webp"
+                    aria-label="View Glass Office"><img src="img/room5.webp" alt="Glass Office" loading="lazy"></button>
+                <h3>Glass Office</h3>
+                <p>Clean and modern</p><button type="button" class="add" data-item="Glass Office">I like this</button>
+            </article>
+            <article class="card" data-tag="home"><button type="button" class="shot" data-zoom="img/home1.webp"
+                    aria-label="View Villa Showcase"><img src="img/home1.webp" alt="Villa Showcase"
+                        loading="lazy"></button>
+                <h3>Villa Showcase</h3>
+                <p>Full home gallery</p><button type="button" class="add" data-item="Villa Showcase">I like
+                    this</button>
+            </article>
+        </div>
+    </main>
+    <section class="tool quotes">
+        <h2>Customer Reviews</h2>
+        <div class="slots">
+            <figure>
+                <div>★★★★★</div>
+                <blockquote>Your customer's review appears here.</blockquote>
+                <figcaption>Customer 1</figcaption>
+            </figure>
+            <figure>
+                <div>★★★★★</div>
+                <blockquote>Your customer's review appears here.</blockquote>
+                <figcaption>Customer 2</figcaption>
+            </figure>
+            <figure>
+                <div>★★★★★</div>
+                <blockquote>Your customer's review appears here.</blockquote>
+                <figcaption>Customer 3</figcaption>
+            </figure>
+        </div>
+    </section>
+    <form id="form">
+        <h2>Request Consultation</h2>
+        <p id="picked">Nothing selected yet.</p><label>Your name<input name="name" required></label><label>Preferred
+            date<input type="date" name="from" required></label><button type="submit" class="cta">Request
+            Consultation</button>
+        <p id="done" aria-live="polite"></p>
+    </form>
+    <section class="fx">
+        <h2>Effects used on this page</h2>
+        <ul>
+            <li>Counter preloader</li>
+            <li>Logo cutout reveal</li>
+            <li>Curtain reveal</li>
+            <li>Diagonal wipe reveal</li>
+            <li>Scroll animation</li>
+            <li>3D tilt cards</li>
+            <li>Picture wall animation</li>
+            <li>Room mood preview</li>
+        </ul><button type="button" id="replay">Replay intro</button><a href="../contact.html" target="_top">I want a
+            website like this</a>
+    </section>
+    <dialog id="zoom"><img alt="Enlarged view"><button type="button">Close</button></dialog>
+    <script src="demo.js"></script>
+    <script src="extra.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Spice Table (Demo) - PatilWebsmith</title>
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="demo.css">
+</head>
+
+<body class="shop" data-mark="ST" data-multi="1">
+    <div class="note">Demo by PatilWebsmith. Fictional business, sample pictures. <a href="../demos.html"
+            target="_top">Back to demos</a></div>
+    <header><b>Spice Table</b>
+        <nav><a href="#gallery">Gallery</a><a href="#list">Our Menu</a><a href="#form">Place Order</a></nav>
+    </header>
+    <div class="ticker" aria-hidden="true">
+        <div>Fresh today • Order in a tap • Fresh today • Order in a tap • Fresh today • Order in a tap • Fresh today •
+            Order in a tap • Fresh today • Order in a tap • Fresh today • Order in a tap • Fresh today • Order in a tap
+            • Fresh today • Order in a tap • </div>
+    </div>
+    <section class="hero"><img src="img/food1.webp" alt="">
+        <div>
+            <h1>Fresh food, ready to order</h1>
+            <p>Add dishes to your order in a tap.</p><a class="cta" href="#form">Place Order</a>
+        </div>
+    </section>
+    <section id="gallery" class="stage spinstage">
+        <h2>Spin the Menu</h2>
+        <div class="wheel" id="wheel"><img style="--i:0" src="img/food1.webp" alt="Dish 1"><img style="--i:1"
+                src="img/food2.webp" alt="Dish 2"><img style="--i:2" src="img/food3.webp" alt="Dish 3"><img
+                style="--i:3" src="img/food4.webp" alt="Dish 4"><img style="--i:4" src="img/food5.webp"
+                alt="Dish 5"><img style="--i:5" src="img/food6.webp" alt="Dish 6"></div><button type="button"
+            class="cta" id="spin">Surprise me</button>
+        <p class="out" id="dish" aria-live="polite"></p>
+    </section>
+    <section id="tool" class="tool">
+        <h2>Your Tray</h2>
+        <div class="tray">
+            <div class="line"><span>Starter Platter</span><button type="button" data-q="-1"
+                    aria-label="Less Starter Platter">−</button><b>0</b><button type="button" data-q="1"
+                    aria-label="More Starter Platter">+</button></div>
+            <div class="line"><span>Grill Special</span><button type="button" data-q="-1"
+                    aria-label="Less Grill Special">−</button><b>0</b><button type="button" data-q="1"
+                    aria-label="More Grill Special">+</button></div>
+            <div class="line"><span>Garden Bowl</span><button type="button" data-q="-1"
+                    aria-label="Less Garden Bowl">−</button><b>0</b><button type="button" data-q="1"
+                    aria-label="More Garden Bowl">+</button></div>
+            <div class="line"><span>Noodle Plate</span><button type="button" data-q="-1"
+                    aria-label="Less Noodle Plate">−</button><b>0</b><button type="button" data-q="1"
+                    aria-label="More Noodle Plate">+</button></div>
+        </div>
+        <p class="out" id="total" aria-live="polite">Tray is empty.</p>
+    </section>
+    <main id="list">
+        <h2>Our Menu</h2>
+        <div class="filters"><button type="button" data-filter="all" aria-pressed="true">All</button><button
+                type="button" data-filter="starter" aria-pressed="false">Starters</button><button type="button"
+                data-filter="main" aria-pressed="false">Mains</button></div>
+        <div class="cards">
+            <article class="card" data-tag="starter"><button type="button" class="shot" data-zoom="img/food1.webp"
+                    aria-label="View Starter Platter"><img src="img/food1.webp" alt="Starter Platter"
+                        loading="lazy"></button>
+                <h3>Starter Platter</h3>
+                <p>Great to share</p><button type="button" class="add" data-item="Starter Platter">Add to order</button>
+            </article>
+            <article class="card" data-tag="main"><button type="button" class="shot" data-zoom="img/food2.webp"
+                    aria-label="View Grill Special"><img src="img/food2.webp" alt="Grill Special"
+                        loading="lazy"></button>
+                <h3>Grill Special</h3>
+                <p>Fresh off the grill</p><button type="button" class="add" data-item="Grill Special">Add to
+                    order</button>
+            </article>
+            <article class="card" data-tag="starter"><button type="button" class="shot" data-zoom="img/food3.webp"
+                    aria-label="View Garden Bowl"><img src="img/food3.webp" alt="Garden Bowl" loading="lazy"></button>
+                <h3>Garden Bowl</h3>
+                <p>Light and fresh</p><button type="button" class="add" data-item="Garden Bowl">Add to order</button>
+            </article>
+            <article class="card" data-tag="main"><button type="button" class="shot" data-zoom="img/food4.webp"
+                    aria-label="View Signature Main"><img src="img/food4.webp" alt="Signature Main"
+                        loading="lazy"></button>
+                <h3>Signature Main</h3>
+                <p>Chef favourite</p><button type="button" class="add" data-item="Signature Main">Add to order</button>
+            </article>
+            <article class="card" data-tag="main"><button type="button" class="shot" data-zoom="img/food5.webp"
+                    aria-label="View Noodle Plate"><img src="img/food5.webp" alt="Noodle Plate" loading="lazy"></button>
+                <h3>Noodle Plate</h3>
+                <p>Tossed to order</p><button type="button" class="add" data-item="Noodle Plate">Add to order</button>
+            </article>
+            <article class="card" data-tag="main"><button type="button" class="shot" data-zoom="img/food6.webp"
+                    aria-label="View Family Meal"><img src="img/food6.webp" alt="Family Meal" loading="lazy"></button>
+                <h3>Family Meal</h3>
+                <p>For the whole table</p><button type="button" class="add" data-item="Family Meal">Add to
+                    order</button>
+            </article>
+        </div>
+    </main>
+    <section class="tool quotes">
+        <h2>Customer Reviews</h2>
+        <div class="slots">
+            <figure>
+                <div>★★★★★</div>
+                <blockquote>Your customer's review appears here.</blockquote>
+                <figcaption>Customer 1</figcaption>
+            </figure>
+            <figure>
+                <div>★★★★★</div>
+                <blockquote>Your customer's review appears here.</blockquote>
+                <figcaption>Customer 2</figcaption>
+            </figure>
+            <figure>
+                <div>★★★★★</div>
+                <blockquote>Your customer's review appears here.</blockquote>
+                <figcaption>Customer 3</figcaption>
+            </figure>
+        </div>
+    </section>
+    <form id="form">
+        <h2>Place Order</h2>
+        <p id="picked">Nothing selected yet.</p><label>Your name<input name="name" required></label><label>Delivery or
+            pickup<select name="mode">
+                <option>Delivery</option>
+                <option>Pickup</option>
+            </select></label><button type="submit" class="cta">Place Order</button>
+        <p id="done" aria-live="polite"></p>
+    </form>
+    <section class="fx">
+        <h2>Effects used on this page</h2>
+        <ul>
+            <li>Counter preloader</li>
+            <li>Logo cutout reveal</li>
+            <li>Curtain reveal</li>
+            <li>Zoom and spin reveal</li>
+            <li>Scroll animation</li>
+            <li>3D tilt cards</li>
+            <li>Spinning menu wheel</li>
+            <li>Quantity tray</li>
+            <li>Scrolling ticker</li>
+        </ul><button type="button" id="replay">Replay intro</button><a href="../contact.html" target="_top">I want a
+            website like this</a>
+    </section>
+    <dialog id="zoom"><img alt="Enlarged view"><button type="button">Close</button></dialog>
+    <script src="demo.js"></script>
+    <script src="extra.js"></script>
+</body>
+
+</html>
